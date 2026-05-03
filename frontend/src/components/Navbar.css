@@ -1,0 +1,103 @@
+.navbar {
+  position: fixed;
+  top: 0; left: 0; right: 0;
+  z-index: 1000;
+  background: rgba(10,10,10,0.95);
+  backdrop-filter: blur(12px);
+  border-bottom: 1px solid rgba(201,168,76,0.15);
+  transition: all 0.3s;
+}
+.nav-container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 30px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  height: 65px;
+}
+.nav-logo {
+  font-size: 1.4rem;
+  font-weight: 700;
+  color: white;
+  letter-spacing: 0.05em;
+  display: flex;
+  align-items: center;
+  gap: 0.3rem;
+}
+.nav-logo span { color: #c9a84c; }
+
+.nav-links {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+}
+.nav-links a {
+  color: rgba(255,255,255,0.65);
+  font-size: 0.78rem;
+  font-weight: 500;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  padding: 6px 14px;
+  border-radius: 4px;
+  transition: all 0.3s;
+}
+.nav-links a:hover {
+  color: #c9a84c;
+  background: rgba(201,168,76,0.06);
+}
+.nav-user {
+  color: #c9a84c;
+  font-size: 0.8rem;
+  font-weight: 600;
+  padding: 0 8px;
+}
+.btn-logout {
+  background: transparent;
+  border: 1px solid rgba(255,255,255,0.15);
+  color: rgba(255,255,255,0.6);
+  padding: 6px 14px;
+  border-radius: 4px;
+  cursor: pointer;
+  font-size: 0.75rem;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  transition: all 0.3s;
+}
+.btn-logout:hover {
+  border-color: #c9a84c;
+  color: #c9a84c;
+}
+.btn-nav-register {
+  background: linear-gradient(135deg, #c9a84c, #9e7b2e) !important;
+  color: #000 !important;
+  font-weight: 700 !important;
+  padding: 7px 18px !important;
+  border-radius: 4px !important;
+  letter-spacing: 0.08em !important;
+}
+.btn-nav-register:hover {
+  background: linear-gradient(135deg, #e8c97e, #c9a84c) !important;
+  color: #000 !important;
+}
+.hamburger {
+  display: none;
+  color: #c9a84c;
+  font-size: 1.5rem;
+  cursor: pointer;
+}
+@media (max-width: 768px) {
+  .hamburger { display: block; }
+  .nav-links {
+    display: none;
+    flex-direction: column;
+    position: absolute;
+    top: 65px; left: 0; right: 0;
+    background: rgba(10,10,10,0.98);
+    padding: 16px;
+    border-bottom: 1px solid rgba(201,168,76,0.15);
+    gap: 4px;
+  }
+  .nav-links.open { display: flex; }
+  .nav-links a { padding: 10px 16px; }
+}

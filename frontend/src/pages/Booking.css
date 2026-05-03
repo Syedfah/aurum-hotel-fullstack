@@ -1,0 +1,71 @@
+.booking-page { padding-top: 65px; }
+.booking-container {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 2rem;
+  padding: 40px 20px;
+  max-width: 1100px;
+}
+.booking-summary img {
+  width: 100%; border-radius: 12px;
+  height: 220px; object-fit: cover;
+  margin-bottom: 1.2rem;
+}
+.summary-type {
+  color: #c9a84c; font-weight: 600;
+  text-transform: capitalize; margin-bottom: 0.4rem;
+}
+.summary-price {
+  font-size: 1.5rem; font-weight: 800;
+  color: #1a3c5e; margin-bottom: 0.8rem;
+}
+.summary-amenities {
+  display: flex; flex-wrap: wrap;
+  gap: 0.4rem; margin-top: 0.8rem;
+}
+.summary-amenities span {
+  font-size: 0.78rem; background: #eef3f8;
+  color: #1a3c5e; padding: 3px 10px; border-radius: 4px;
+}
+.price-calc {
+  margin-top: 1rem; padding: 1rem;
+  background: #f8f9fa; border-radius: 8px;
+}
+.price-calc div {
+  display: flex; justify-content: space-between;
+}
+.price-calc strong { color: #c9a84c; font-size: 1.1rem; }
+
+.booking-form-box {
+  background: white; border-radius: 12px;
+  padding: 2rem; box-shadow: 0 4px 20px rgba(0,0,0,0.08);
+}
+.booking-form-box h2 {
+  color: #1a3c5e; font-size: 1.3rem;
+  margin-bottom: 1.5rem;
+}
+.form-row-2 { display: grid; grid-template-columns: 1fr 1fr; gap: 1rem; }
+.total-bar {
+  display: flex; justify-content: space-between;
+  align-items: center; background: #1a3c5e;
+  color: white; padding: 1rem 1.2rem;
+  border-radius: 8px; margin-bottom: 1rem;
+}
+.total-bar strong { color: #c9a84c; font-size: 1.3rem; }
+
+.booking-success {
+  text-align: center; padding: 2rem;
+}
+.success-icon {
+  width: 70px; height: 70px;
+  background: #d4edda; color: #155724;
+  border-radius: 50%; font-size: 2rem;
+  display: flex; align-items: center;
+  justify-content: center; margin: 0 auto 1rem;
+}
+.booking-success h3 { color: #1a3c5e; font-size: 1.4rem; margin-bottom: 0.8rem; }
+.booking-success p { color: #666; margin-bottom: 1.5rem; }
+
+@media (max-width: 768px) {
+  .booking-container { grid-template-columns: 1fr; }
+}

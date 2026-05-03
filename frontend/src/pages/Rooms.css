@@ -1,0 +1,70 @@
+.rooms-page { padding-top: 65px; }
+
+.filter-bar {
+  display: flex; flex-wrap: wrap;
+  gap: 0.5rem; margin-bottom: 2rem;
+}
+.filter-btn {
+  padding: 8px 18px; border-radius: 20px;
+  border: 1.5px solid #dee2e6;
+  background: white; cursor: pointer;
+  font-size: 0.85rem; font-weight: 500;
+  transition: all 0.3s; color: #555;
+}
+.filter-btn:hover, .filter-btn.active {
+  background: #1a3c5e; color: white;
+  border-color: #1a3c5e;
+}
+
+.rooms-list { display: flex; flex-direction: column; gap: 1.5rem; }
+.room-list-card {
+  background: white; border-radius: 12px;
+  display: flex; overflow: hidden;
+  box-shadow: 0 4px 20px rgba(0,0,0,0.08);
+  transition: transform 0.3s;
+}
+.room-list-card:hover { transform: translateY(-3px); }
+
+.room-list-img {
+  flex: 0 0 320px; overflow: hidden;
+}
+.room-list-img img {
+  width: 100%; height: 100%;
+  object-fit: cover; transition: transform 0.5s;
+}
+.room-list-card:hover .room-list-img img { transform: scale(1.05); }
+
+.room-list-body { flex: 1; padding: 1.5rem; }
+.room-list-header {
+  display: flex; justify-content: space-between;
+  align-items: flex-start; margin-bottom: 0.8rem;
+}
+.room-list-header h2 { color: #1a3c5e; font-size: 1.3rem; }
+.room-type-badge {
+  background: #eef3f8; color: #1a3c5e;
+  padding: 3px 10px; border-radius: 4px;
+  font-size: 0.75rem; font-weight: 600;
+  text-transform: capitalize;
+}
+.room-list-price span {
+  font-size: 1.6rem; font-weight: 800; color: #c9a84c;
+}
+.room-list-price small { color: #888; }
+.room-list-body p { color: #666; font-size: 0.9rem; margin-bottom: 1rem; }
+.room-list-amenities {
+  display: flex; flex-wrap: wrap; gap: 0.4rem; margin-bottom: 1rem;
+}
+.room-list-amenities span {
+  font-size: 0.78rem; background: #f0f4f8;
+  color: #1a3c5e; padding: 4px 10px; border-radius: 4px;
+}
+.room-list-footer {
+  display: flex; justify-content: space-between; align-items: center;
+}
+.room-list-footer > span { color: #888; font-size: 0.85rem; }
+
+@media (max-width: 768px) {
+  .room-list-card { flex-direction: column; }
+  .room-list-img { flex: none; height: 200px; }
+  .room-list-footer { flex-direction: column; gap: 1rem; align-items: flex-start; }
+}

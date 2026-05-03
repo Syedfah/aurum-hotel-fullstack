@@ -1,0 +1,66 @@
+.mybookings-page { padding-top: 65px; }
+.stats-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 1rem; margin-bottom: 2.5rem;
+}
+.stat-card {
+  background: white; border-radius: 12px;
+  padding: 1.5rem; text-align: center;
+  box-shadow: 0 2px 12px rgba(0,0,0,0.07);
+  border-top: 4px solid #c9a84c;
+}
+.stat-card h2 { font-size: 2rem; color: #1a3c5e; }
+.stat-card p  { color: #888; font-size: 0.85rem; margin-top: 0.3rem; }
+
+.bookings-title {
+  font-size: 1.3rem; color: #1a3c5e;
+  margin-bottom: 1rem; font-weight: 700;
+}
+.booking-card {
+  background: white; border-radius: 12px;
+  display: flex; overflow: hidden;
+  box-shadow: 0 2px 12px rgba(0,0,0,0.07);
+  margin-bottom: 1rem;
+}
+.booking-img { flex: 0 0 180px; }
+.booking-img img {
+  width: 100%; height: 100%; object-fit: cover;
+}
+.booking-info { flex: 1; padding: 1.2rem; }
+.booking-top {
+  display: flex; justify-content: space-between;
+  align-items: center; margin-bottom: 0.8rem;
+}
+.booking-top h3 { color: #1a3c5e; font-size: 1.1rem; }
+.status-badge {
+  color: white; padding: 4px 12px;
+  border-radius: 20px; font-size: 0.78rem;
+  font-weight: 600; text-transform: capitalize;
+}
+.booking-dates {
+  display: flex; gap: 1.5rem; flex-wrap: wrap;
+  color: #666; font-size: 0.85rem; margin-bottom: 0.8rem;
+}
+.booking-dates strong { color: #1a3c5e; }
+.booking-footer {
+  display: flex; justify-content: space-between; align-items: center;
+}
+.booking-total strong { color: #c9a84c; font-size: 1.1rem; }
+.btn-cancel {
+  background: transparent; color: #dc3545;
+  border: 1.5px solid #dc3545;
+  padding: 6px 14px; border-radius: 6px;
+  cursor: pointer; font-size: 0.82rem;
+  transition: all 0.3s;
+}
+.btn-cancel:hover { background: #dc3545; color: white; }
+
+.empty-bookings { text-align: center; padding: 3rem; }
+.empty-bookings p { color: #888; margin-bottom: 1rem; }
+
+@media (max-width: 768px) {
+  .stats-grid { grid-template-columns: 1fr 1fr; }
+  .booking-card { flex-direction: column; }
+  .booking-img { height: 180px; }
+}
